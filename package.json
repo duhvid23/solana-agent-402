@@ -1,0 +1,37 @@
+{
+  "name": "solana-agent-402",
+  "version": "0.1.0",
+  "description": "Request-bound Solana wallet signatures and HTTP 402 payment challenges for autonomous agents. No database, no framework, no dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./express": "./src/adapters/express.js",
+    "./store": "./src/store.js"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/run.js"
+  },
+  "keywords": [
+    "solana",
+    "http-402",
+    "payment-required",
+    "agent",
+    "ed25519",
+    "replay-protection",
+    "idempotency",
+    "x402"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}
