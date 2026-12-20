@@ -3,6 +3,10 @@
   "version": "0.1.0",
   "description": "Request-bound Solana wallet signatures and HTTP 402 payment challenges for autonomous agents. No database, no framework, no dependencies.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duhvid23/solana-agent-402.git"
+  },
   "type": "module",
   "engines": {
     "node": ">=20.0.0"
